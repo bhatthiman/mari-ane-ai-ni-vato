@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>મારી અને AIની વાતો – પરિભાષા કોશ અને સંદર્ભ લિંક્સ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #18345c;
+      --navy-light: #244b82;
+      --slate: #465870;
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --border: #dde3ec;
+      --text: #22262c;
+      --muted: #64748b;
+      --accent-bg: #eef4fc;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Noto Sans Gujarati', 'Nirmala UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    header {
+      background: linear-gradient(135deg, var(--navy) 0%, #102442 100%);
+      color: #fff;
+      padding: 2rem 1.25rem 1.75rem;
+      text-align: center;
+      border-bottom: 4px solid #3b82f6;
+    }
+    header .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.14);
+      padding: 0.25rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      margin-bottom: 0.6rem;
+    }
+    header h1 {
+      margin: 0.2rem 0 0.35rem;
+      font-size: 1.85rem;
+      font-weight: 700;
+    }
+    header p {
+      margin: 0 auto;
+      max-width: 680px;
+      font-size: 0.98rem;
+      color: #dbe7f7;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 1.25rem 1rem 3rem;
+    }
+    .controls {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem;
+      margin-bottom: 1.25rem;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+      position: sticky;
+      top: 0.5rem;
+      z-index: 20;
+    }
+    .search-box {
+      width: 100%;
+      padding: 0.7rem 1rem;
+      font-size: 1rem;
+      font-family: inherit;
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      outline: none;
+      margin-bottom: 0.75rem;
+    }
+    .search-box:focus {
+      border-color: var(--navy);
+    }
+    .chapter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+    .pill {
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      color: var(--slate);
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-family: inherit;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .pill:hover {
+      background: var(--accent-bg);
+      color: var(--navy);
+    }
+    .pill.active {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+    }
+    .chapter-section {
+      margin-bottom: 2rem;
+      scroll-margin-top: 8.5rem;
+    }
+    .chapter-header {
+      background: var(--card);
+      border-left: 5px solid var(--navy);
+      border-top: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 0.85rem 1.1rem;
+      border-radius: 8px;
+      margin-bottom: 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .chapter-header h2 {
+      margin: 0;
+      font-size: 1.25rem;
+      color: var(--navy);
+    }
+    .term-count {
+      font-size: 0.82rem;
+      color: var(--muted);
+      background: var(--bg);
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+    }
+    .term-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.15rem;
+      margin-bottom: 0.75rem;
+      box-shadow: 0 1px 4px rgba(15, 23, 42, 0.03);
+    }
+    .term-title {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin: 0 0 0.4rem;
+    }
+    .term-desc {
+      margin: 0 0 0.7rem;
+      font-size: 0.97rem;
+      color: var(--text);
+    }
+    .links-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      align-items: center;
+      padding-top: 0.55rem;
+      border-top: 1px dashed var(--border);
+    }
+    .links-label {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .ref-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-size: 0.84rem;
+      color: var(--navy-light);
+      background: var(--accent-bg);
+      text-decoration: none;
+      padding: 0.25rem 0.65rem;
+      border-radius: 6px;
+      font-weight: 500;
+      transition: background 0.15s;
+    }
+    .ref-link:hover {
+      background: #dce8f9;
+      text-decoration: underline;
+    }
+    .empty-msg {
+      text-align: center;
+      padding: 2rem;
+      color: var(--muted);
+      background: var(--card);
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    footer {
+      text-align: center;
+      padding: 1.5rem 1rem 2.5rem;
+      color: var(--muted);
+      font-size: 0.88rem;
+      border-top: 1px solid var(--border);
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="badge">પુસ્તક સહાયક ડિજિટલ કોશ • હિમાંશુ ભટ્ટ</div>
+    <h1>મારી અને AIની વાતો</h1>
+    <p>પ્રકરણ પ્રમાણે પરિભાષા કોશ, સરળ ગુજરાતી સમજૂતી અને વધુ ઊંડાણપૂર્વક જાણવા માટેની સત્તાવાર સંદર્ભ લિંક્સ</p>
+  </header>
+
+  <main class="container">
+    <div class="controls">
+      <input type="text" id="searchInput" class="search-box" placeholder="કોઈ પણ શબ્દ શોધો (દા.ત., FreeCAD, RAG, Docker, GCompris, Ollama, PII)..." />
+      <div class="chapter-pills" id="chapterPills"></div>
+    </div>
+
+    <div id="contentArea"></div>
+  </main>
+
+  <footer>
+    <strong>મારી અને AIની વાતો</strong> — આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) સાથેની એક અનોખી સફર<br />
+    © હિમાંશુ ભટ્ટ • MechXcel Open-Source Initiative
+  </footer>
+
+  <script src="glossary-data.js"></script>
+  <script>
+    const pillsEl = document.getElementById('chapterPills');
+    const contentEl = document.getElementById('contentArea');
+    const searchEl = document.getElementById('searchInput');
+
+    let selectedChapter = 'all';
+
+    function getHashChapter() {
+      const h = window.location.hash.replace('#', '').trim().toLowerCase();
+      if (/^ch([1-9]|10)$/.test(h)) return h;
+      const params = new URLSearchParams(window.location.search);
+      const q = params.get('ch');
+      if (q && /^([1-9]|10)$/.test(q)) return 'ch' + q;
+      return 'all';
+    }
+
+    function buildPills() {
+      pillsEl.innerHTML = '';
+      const allBtn = document.createElement('button');
+      allBtn.className = 'pill' + (selectedChapter === 'all' ? ' active' : '');
+      allBtn.textContent = 'બધા પ્રકરણો (૧–૧૦)';
+      allBtn.onclick = () => {
+        selectedChapter = 'all';
+        history.replaceState(null, '', window.location.pathname);
+        render();
+      };
+      pillsEl.appendChild(allBtn);
+
+      BOOK_GLOSSARY.forEach(ch => {
+        const btn = document.createElement('button');
+        btn.className = 'pill' + (selectedChapter === ch.id ? ' active' : '');
+        btn.textContent = 'પ્રકરણ ' + ch.num;
+        btn.onclick = () => {
+          selectedChapter = ch.id;
+          history.replaceState(null, '', '#' + ch.id);
+          render();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        };
+        pillsEl.appendChild(btn);
+      });
+    }
+
+    function render() {
+      buildPills();
+      const query = searchEl.value.trim().toLowerCase();
+      contentEl.innerHTML = '';
+      let totalShown = 0;
+
+      BOOK_GLOSSARY.forEach(ch => {
+        if (!query && selectedChapter !== 'all' && ch.id !== selectedChapter) return;
+
+        const filteredTerms = ch.terms.filter(item => {
+          if (!query) return true;
+          return item.term.toLowerCase().includes(query) || item.desc.toLowerCase().includes(query);
+        });
+
+        if (filteredTerms.length === 0) return;
+        totalShown += filteredTerms.length;
+
+        const sec = document.createElement('section');
+        sec.className = 'chapter-section';
+        sec.id = ch.id;
+
+        const hdr = document.createElement('div');
+        hdr.className = 'chapter-header';
+        hdr.innerHTML = `<h2>${ch.title}</h2><span class="term-count">${filteredTerms.length} શબ્દો</span>`;
+        sec.appendChild(hdr);
+
+        filteredTerms.forEach(item => {
+          const card = document.createElement('div');
+          card.className = 'term-card';
+
+          const linksHtml = item.links.map(l =>
+            `<a class="ref-link" href="${l.url}" target="_blank" rel="noopener noreferrer">↗ ${l.label}</a>`
+          ).join('');
+
+          card.innerHTML = `
+            <div class="term-title">${item.term}</div>
+            <p class="term-desc">${item.desc}</p>
+            <div class="links-row">
+              <span class="links-label">વધુ જાણો:</span>
+              ${linksHtml}
+            </div>
+          `;
+          sec.appendChild(card);
+        });
+
+        contentEl.appendChild(sec);
+      });
+
+      if (totalShown === 0) {
+        contentEl.innerHTML = '<div class="empty-msg">તમારી શોધ મુજબ કોઈ શબ્દ મળ્યો નથી. કૃપા કરીને બીજો શબ્દ પ્રયત્ન કરો.</div>';
+      }
+    }
+
+    window.addEventListener('hashchange', () => {
+      selectedChapter = getHashChapter();
+      render();
+    });
+
+    searchEl.addEventListener('input', () => render());
+
+    selectedChapter = getHashChapter();
+    render();
+  </script>
+</body>
+</html>
