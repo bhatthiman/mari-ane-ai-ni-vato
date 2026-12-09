@@ -345,22 +345,12 @@
             linksEl.className = 'links-row';
             item.links.forEach(l => {
               const a = document.createElement('a');
-
-				const isGoogle = l.url.includes('google.com/search');
-				a.className = 'ref-link' + (isGoogle ? ' google-link' : '');
-				if (isGoogle) {
-				  const q = new URL(l.url).searchParams.get('q') || '';
-				  a.href = `https://search.brave.com/search?q=${encodeURIComponent(q)}`;
-				  // Or use ChatGPT: `https://chatgpt.com/?q=${encodeURIComponent(q)}`
-				} else {
-				  a.href = l.url;
-				}
-
-
+              const isGoogle = l.url.includes('google.com/search');
+              a.className = 'ref-link' + (isGoogle ? ' google-link' : '');
+              a.href = l.url;
               a.target = '_blank';
               a.rel = 'noopener noreferrer';
-              a.textContent = (isGoogle ? '🔍 ' + l.label.replace('Google', 'AI') : '↗ ' + l.label);
-	      //a.textContent = (isGoogle ? '🔍 ' + l.label.replace('Google', 'Brave') : '↗ ' + l.label);
+              a.textContent = (isGoogle ? '🔍 ' : '↗ ') + l.label;
               linksEl.appendChild(a);
             });
             card.appendChild(linksEl);
