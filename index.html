@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>મારી અને AIની વાતો – પરિભાષા કોશ અને સંદર્ભ લિંક્સ</title>
+  <title>મારી અને AIની વાતો – પરિભાષા કોશ</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -12,12 +12,14 @@
       --navy: #18345c;
       --navy-light: #244b82;
       --slate: #465870;
-      --bg: #f6f8fb;
+      --bg: #f4f6fa;
       --card: #ffffff;
-      --border: #dde3ec;
-      --text: #22262c;
+      --border: #dce3ed;
+      --text: #1e232a;
       --muted: #64748b;
-      --accent-bg: #eef4fc;
+      --accent-bg: #edf3fc;
+      --google-bg: #f1f5f9;
+      --detail-bg: #f8fafd;
     }
     * { box-sizing: border-box; }
     body {
@@ -25,211 +27,217 @@
       font-family: 'Noto Sans Gujarati', 'Nirmala UI', system-ui, -apple-system, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.7;
+      line-height: 1.55;
+      font-size: 0.94rem;
     }
     header {
       background: linear-gradient(135deg, var(--navy) 0%, #102442 100%);
       color: #fff;
-      padding: 2rem 1.25rem 1.75rem;
-      text-align: center;
-      border-bottom: 4px solid #3b82f6;
+      padding: 0.8rem 1rem;
+      border-bottom: 3px solid #3b82f6;
     }
-    header .badge {
-      display: inline-block;
-      background: rgba(255,255,255,0.14);
-      padding: 0.25rem 0.85rem;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      margin-bottom: 0.6rem;
-    }
-    header h1 {
-      margin: 0.2rem 0 0.35rem;
-      font-size: 1.85rem;
-      font-weight: 700;
-    }
-    header p {
+    .header-inner {
+      max-width: 850px;
       margin: 0 auto;
-      max-width: 680px;
-      font-size: 0.98rem;
-      color: #dbe7f7;
-    }
-    .container {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 1.25rem 1rem 3rem;
-    }
-    .controls {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1rem;
-      margin-bottom: 1.25rem;
-      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
-      position: sticky;
-      top: 0.5rem;
-      z-index: 20;
-    }
-    .search-box {
-      width: 100%;
-      padding: 0.7rem 1rem;
-      font-size: 1rem;
-      font-family: inherit;
-      border: 1.5px solid var(--border);
-      border-radius: 8px;
-      outline: none;
-      margin-bottom: 0.75rem;
-    }
-    .search-box:focus {
-      border-color: var(--navy);
-    }
-    .chapter-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.45rem;
-    }
-    .pill {
-      border: 1px solid var(--border);
-      background: #f8fafc;
-      color: var(--slate);
-      padding: 0.35rem 0.75rem;
-      border-radius: 999px;
-      font-size: 0.86rem;
-      font-family: inherit;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-    .pill:hover {
-      background: var(--accent-bg);
-      color: var(--navy);
-    }
-    .pill.active {
-      background: var(--navy);
-      color: #fff;
-      border-color: var(--navy);
-    }
-    .chapter-section {
-      margin-bottom: 2rem;
-      scroll-margin-top: 8.5rem;
-    }
-    .chapter-header {
-      background: var(--card);
-      border-left: 5px solid var(--navy);
-      border-top: 1px solid var(--border);
-      border-right: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-      padding: 0.85rem 1.1rem;
-      border-radius: 8px;
-      margin-bottom: 0.9rem;
+      padding: 0 1rem;
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
+      gap: 0.3rem 1rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.22rem;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+    header .sub {
+      font-size: 0.8rem;
+      color: #cbd9ee;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0.7rem 0.75rem 2rem;
+    }
+    .controls {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.5rem;
+      margin-bottom: 0.8rem;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+      position: sticky;
+      top: 0.35rem;
+      z-index: 20;
+      display: flex;
+      gap: 0.45rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .chapter-select {
+      flex: 1 1 230px;
+      padding: 0.46rem 0.6rem;
+      font-size: 0.89rem;
+      font-family: inherit;
+      font-weight: 600;
+      color: var(--navy);
+      background: #f8fafc;
+      border: 1.5px solid var(--border);
+      border-radius: 6px;
+      outline: none;
+      cursor: pointer;
+    }
+    .chapter-select:focus {
+      border-color: var(--navy);
+    }
+    .search-box {
+      flex: 2 1 250px;
+      padding: 0.46rem 0.68rem;
+      font-size: 0.89rem;
+      font-family: inherit;
+      border: 1.5px solid var(--border);
+      border-radius: 6px;
+      outline: none;
+    }
+    .search-box:focus {
+      border-color: var(--navy);
+    }
+    .chapter-section {
+      margin-bottom: 1.15rem;
+      scroll-margin-top: 4.3rem;
+    }
+    .chapter-header {
+      background: var(--card);
+      border-left: 4px solid var(--navy);
+      border-top: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 0.48rem 0.75rem;
+      border-radius: 6px;
+      margin-bottom: 0.55rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
       gap: 0.5rem;
     }
     .chapter-header h2 {
       margin: 0;
-      font-size: 1.25rem;
+      font-size: 1.03rem;
       color: var(--navy);
     }
     .term-count {
-      font-size: 0.82rem;
+      font-size: 0.75rem;
       color: var(--muted);
       background: var(--bg);
-      padding: 0.2rem 0.65rem;
+      padding: 0.1rem 0.48rem;
       border-radius: 999px;
+      white-space: nowrap;
     }
     .term-card {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 1rem 1.15rem;
-      margin-bottom: 0.75rem;
-      box-shadow: 0 1px 4px rgba(15, 23, 42, 0.03);
+      border-radius: 7px;
+      padding: 0.65rem 0.82rem;
+      margin-bottom: 0.5rem;
     }
     .term-title {
-      font-size: 1.08rem;
+      font-size: 0.98rem;
       font-weight: 700;
       color: var(--navy);
-      margin: 0 0 0.4rem;
+      margin: 0 0 0.25rem;
     }
     .term-desc {
-      margin: 0 0 0.7rem;
-      font-size: 0.97rem;
+      margin: 0 0 0.38rem;
+      font-size: 0.9rem;
       color: var(--text);
+    }
+    .term-detail {
+      margin: 0 0 0.5rem;
+      padding: 0.45rem 0.65rem;
+      background: var(--detail-bg);
+      border-left: 2.5px solid #93c5fd;
+      border-radius: 4px;
+      font-size: 0.87rem;
+      color: #2d3642;
+      line-height: 1.6;
     }
     .links-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.5rem;
+      gap: 0.35rem;
       align-items: center;
-      padding-top: 0.55rem;
+      padding-top: 0.4rem;
       border-top: 1px dashed var(--border);
-    }
-    .links-label {
-      font-size: 0.82rem;
-      font-weight: 600;
-      color: var(--muted);
     }
     .ref-link {
       display: inline-flex;
       align-items: center;
-      gap: 0.3rem;
-      font-size: 0.84rem;
+      gap: 0.2rem;
+      font-size: 0.77rem;
       color: var(--navy-light);
       background: var(--accent-bg);
       text-decoration: none;
-      padding: 0.25rem 0.65rem;
-      border-radius: 6px;
+      padding: 0.16rem 0.52rem;
+      border-radius: 4px;
       font-weight: 500;
-      transition: background 0.15s;
     }
     .ref-link:hover {
       background: #dce8f9;
       text-decoration: underline;
     }
+    .ref-link.google-link {
+      color: #334155;
+      background: var(--google-bg);
+      border: 1px solid #e2e8f0;
+    }
+    .ref-link.google-link:hover {
+      background: #e2e8f0;
+    }
     .empty-msg {
       text-align: center;
-      padding: 2rem;
+      padding: 1.25rem;
       color: var(--muted);
       background: var(--card);
-      border-radius: 10px;
+      border-radius: 8px;
       border: 1px solid var(--border);
+      font-size: 0.9rem;
     }
     footer {
       text-align: center;
-      padding: 1.5rem 1rem 2.5rem;
+      padding: 1rem 0.75rem 1.75rem;
       color: var(--muted);
-      font-size: 0.88rem;
+      font-size: 0.8rem;
       border-top: 1px solid var(--border);
-      margin-top: 2rem;
+      margin-top: 1.25rem;
     }
   </style>
 </head>
 <body>
   <header>
-    <div class="badge">પુસ્તક સહાયક ડિજિટલ કોશ • હિમાંશુ ભટ્ટ</div>
-    <h1>મારી અને AIની વાતો</h1>
-    <p>પ્રકરણ પ્રમાણે પરિભાષા કોશ, સરળ ગુજરાતી સમજૂતી અને વધુ ઊંડાણપૂર્વક જાણવા માટેની સત્તાવાર સંદર્ભ લિંક્સ</p>
+    <div class="header-inner">
+      <h1>મારી અને AIની વાતો – પરિભાષા કોશ</h1>
+      <span class="sub">હિમાંશુ ભટ્ટ </span>
+    </div>
   </header>
 
   <main class="container">
     <div class="controls">
-      <input type="text" id="searchInput" class="search-box" placeholder="કોઈ પણ શબ્દ શોધો (દા.ત., FreeCAD, RAG, Docker, GCompris, Ollama, PII)..." />
-      <div class="chapter-pills" id="chapterPills"></div>
+      <select id="chapterSelect" class="chapter-select" aria-label="પ્રકરણ પસંદ કરો"></select>
+      <input type="text" id="searchInput" class="search-box" placeholder="શબ્દ શોધો (દા.ત. FreeCAD, RAG, Docker, PII)..." />
     </div>
 
     <div id="contentArea"></div>
   </main>
 
   <footer>
-    <strong>મારી અને AIની વાતો</strong> — આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) સાથેની એક અનોખી સફર<br />
-    © હિમાંશુ ભટ્ટ • MechXcel Open-Source Initiative
+    <strong>મારી અને AIની વાતો</strong> — આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) સાથેની એક અનોખી સફર • હિમાંશુ ભટ્ટ
   </footer>
 
   <script src="glossary-data.js"></script>
   <script>
-    const pillsEl = document.getElementById('chapterPills');
+    const selectEl = document.getElementById('chapterSelect');
     const contentEl = document.getElementById('contentArea');
     const searchEl = document.getElementById('searchInput');
 
@@ -244,34 +252,24 @@
       return 'all';
     }
 
-    function buildPills() {
-      pillsEl.innerHTML = '';
-      const allBtn = document.createElement('button');
-      allBtn.className = 'pill' + (selectedChapter === 'all' ? ' active' : '');
-      allBtn.textContent = 'બધા પ્રકરણો (૧–૧૦)';
-      allBtn.onclick = () => {
-        selectedChapter = 'all';
-        history.replaceState(null, '', window.location.pathname);
-        render();
-      };
-      pillsEl.appendChild(allBtn);
+    function populateDropdown() {
+      selectEl.innerHTML = '';
+      const allOpt = document.createElement('option');
+      allOpt.value = 'all';
+      allOpt.textContent = 'બધા પ્રકરણો (પ્રકરણ ૧ – ૧૦)';
+      selectEl.appendChild(allOpt);
 
       BOOK_GLOSSARY.forEach(ch => {
-        const btn = document.createElement('button');
-        btn.className = 'pill' + (selectedChapter === ch.id ? ' active' : '');
-        btn.textContent = 'પ્રકરણ ' + ch.num;
-        btn.onclick = () => {
-          selectedChapter = ch.id;
-          history.replaceState(null, '', '#' + ch.id);
-          render();
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        };
-        pillsEl.appendChild(btn);
+        const opt = document.createElement('option');
+        opt.value = ch.id;
+        opt.textContent = ch.title;
+        selectEl.appendChild(opt);
       });
+      selectEl.value = selectedChapter;
     }
 
     function render() {
-      buildPills();
+      selectEl.value = selectedChapter;
       const query = searchEl.value.trim().toLowerCase();
       contentEl.innerHTML = '';
       let totalShown = 0;
@@ -281,7 +279,11 @@
 
         const filteredTerms = ch.terms.filter(item => {
           if (!query) return true;
-          return item.term.toLowerCase().includes(query) || item.desc.toLowerCase().includes(query);
+          return (
+            item.term.toLowerCase().includes(query) ||
+            item.desc.toLowerCase().includes(query) ||
+            (item.detail && item.detail.toLowerCase().includes(query))
+          );
         });
 
         if (filteredTerms.length === 0) return;
@@ -300,18 +302,39 @@
           const card = document.createElement('div');
           card.className = 'term-card';
 
-          const linksHtml = item.links.map(l =>
-            `<a class="ref-link" href="${l.url}" target="_blank" rel="noopener noreferrer">↗ ${l.label}</a>`
-          ).join('');
+          const titleEl = document.createElement('div');
+          titleEl.className = 'term-title';
+          titleEl.textContent = item.term;
+          card.appendChild(titleEl);
 
-          card.innerHTML = `
-            <div class="term-title">${item.term}</div>
-            <p class="term-desc">${item.desc}</p>
-            <div class="links-row">
-              <span class="links-label">વધુ જાણો:</span>
-              ${linksHtml}
-            </div>
-          `;
+          const descEl = document.createElement('p');
+          descEl.className = 'term-desc';
+          descEl.textContent = item.desc;
+          card.appendChild(descEl);
+
+          if (item.detail && item.detail !== item.desc) {
+            const detailEl = document.createElement('p');
+            detailEl.className = 'term-detail';
+            detailEl.textContent = item.detail;
+            card.appendChild(detailEl);
+          }
+
+          if (item.links && item.links.length > 0) {
+            const linksEl = document.createElement('div');
+            linksEl.className = 'links-row';
+            item.links.forEach(l => {
+              const a = document.createElement('a');
+              const isGoogle = l.url.includes('google.com/search');
+              a.className = 'ref-link' + (isGoogle ? ' google-link' : '');
+              a.href = l.url;
+              a.target = '_blank';
+              a.rel = 'noopener noreferrer';
+              a.textContent = (isGoogle ? '🔍 ' : '↗ ') + l.label;
+              linksEl.appendChild(a);
+            });
+            card.appendChild(linksEl);
+          }
+
           sec.appendChild(card);
         });
 
@@ -323,6 +346,17 @@
       }
     }
 
+    selectEl.addEventListener('change', () => {
+      selectedChapter = selectEl.value;
+      if (selectedChapter === 'all') {
+        history.replaceState(null, '', window.location.pathname);
+      } else {
+        history.replaceState(null, '', '#' + selectedChapter);
+      }
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
     window.addEventListener('hashchange', () => {
       selectedChapter = getHashChapter();
       render();
@@ -331,6 +365,7 @@
     searchEl.addEventListener('input', () => render());
 
     selectedChapter = getHashChapter();
+    populateDropdown();
     render();
   </script>
 </body>
