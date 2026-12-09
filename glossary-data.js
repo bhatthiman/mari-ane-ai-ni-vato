@@ -9,7 +9,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+artificial+intelligence+AI+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+artificial+intelligence+AI+in+gujarati&udm=50"
           }
         ]
       },
@@ -20,7 +20,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+C+programming+language+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+C+programming+language+in+gujarati&udm=50"
           }
         ]
       },
@@ -31,11 +31,11 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Microsoft VBA Documentation",
-            "url": "https://learn.microsoft.com/en-us/office/vba/library-reference/concepts/getting-started-with-vba-in-office"
+            "url": "https://learn.microsoft.com/en-us/office/vba/library-reference/concepts/getting-started-with-vba-in-office&udm=50"
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Visual+Basic+VBA+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Visual+Basic+VBA+in+gujarati&udm=50"
           }
         ]
       },
@@ -46,7 +46,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+macros+and+computer+automation+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+macros+and+computer+automation+in+gujarati&udm=50"
           }
         ]
       },
@@ -61,7 +61,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+open+source+software+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+open+source+software+in+gujarati&udm=50"
           }
         ]
       },
@@ -80,7 +80,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+FreeCAD+3D+CAD+software+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+FreeCAD+3D+CAD+software+in+gujarati&udm=50"
           }
         ]
       },
@@ -95,7 +95,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+OpenFOAM+CFD+simulation+software+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+OpenFOAM+CFD+simulation+software+in+gujarati&udm=50"
           }
         ]
       },
@@ -110,7 +110,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Gmsh+mesh+generator+for+FEA+CFD+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Gmsh+mesh+generator+for+FEA+CFD+in+gujarati&udm=50"
           }
         ]
       },
@@ -129,7 +129,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Linux+operating+system+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Linux+operating+system+in+gujarati&udm=50"
           }
         ]
       },
@@ -140,7 +140,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+computer+workstation+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+computer+workstation+in+gujarati&udm=50"
           }
         ]
       },
@@ -155,7 +155,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+ChatGPT+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+ChatGPT+in+gujarati&udm=50"
           }
         ]
       },
@@ -170,7 +170,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+prompt+engineering+in+AI+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+prompt+engineering+in+AI+in+gujarati&udm=50"
           }
         ]
       },
@@ -181,7 +181,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+local+large+language+models+LLM+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+local+large+language+models+LLM+in+gujarati&udm=50"
           }
         ]
       }
@@ -203,7 +203,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Microsoft+Windows+operating+system+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Microsoft+Windows+operating+system+in+gujarati&udm=50"
           }
         ]
       },
@@ -214,7 +214,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Finite+Element+Analysis+FEA+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Finite+Element+Analysis+FEA+in+gujarati&udm=50"
           }
         ]
       },
@@ -229,7 +229,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Enterprise+Resource+Planning+ERP+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Enterprise+Resource+Planning+ERP+in+gujarati&udm=50"
           }
         ]
       },
@@ -240,7 +240,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+computer+server+and+data+server+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+computer+server+and+data+server+in+gujarati&udm=50"
           }
         ]
       },
@@ -259,7 +259,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Ubuntu+Linux+server+and+desktop+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Ubuntu+Linux+server+and+desktop+in+gujarati&udm=50"
           }
         ]
       },
@@ -270,7 +270,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Linux+command+line+and+terminal+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Linux+command+line+and+terminal+in+gujarati&udm=50"
           }
         ]
       },
@@ -281,7 +281,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+software+and+server+configuration+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+software+and+server+configuration+in+gujarati&udm=50"
           }
         ]
       },
@@ -296,7 +296,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+firewall+and+UFW+in+Ubuntu+Linux+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+firewall+and+UFW+in+Ubuntu+Linux+in+gujarati&udm=50"
           }
         ]
       },
@@ -307,7 +307,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+port+forwarding+in+networking+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+port+forwarding+in+networking+in+gujarati&udm=50"
           }
         ]
       },
@@ -326,7 +326,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Nextcloud+self+hosted+cloud+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Nextcloud+self+hosted+cloud+in+gujarati&udm=50"
           }
         ]
       },
@@ -337,7 +337,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+data+privacy+and+self+hosting+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+data+privacy+and+self+hosting+in+gujarati&udm=50"
           }
         ]
       }
@@ -355,7 +355,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Large+Language+Model+LLM+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Large+Language+Model+LLM+in+gujarati&udm=50"
           }
         ]
       },
@@ -374,7 +374,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+DeepSeek+R1+reasoning+AI+model+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+DeepSeek+R1+reasoning+AI+model+in+gujarati&udm=50"
           }
         ]
       },
@@ -393,7 +393,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Meta+Llama+and+Mistral+open+AI+models+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Meta+Llama+and+Mistral+open+AI+models+in+gujarati&udm=50"
           }
         ]
       },
@@ -408,7 +408,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+AI+model+weights+and+open+source+license+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+AI+model+weights+and+open+source+license+in+gujarati&udm=50"
           }
         ]
       },
@@ -427,7 +427,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+LibreOffice+and+ONLYOFFICE+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+LibreOffice+and+ONLYOFFICE+in+gujarati&udm=50"
           }
         ]
       },
@@ -446,7 +446,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Ollama+run+local+LLMs+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Ollama+run+local+LLMs+in+gujarati&udm=50"
           }
         ]
       },
@@ -457,7 +457,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+API+Application+Programming+Interface+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+API+Application+Programming+Interface+in+gujarati&udm=50"
           }
         ]
       },
@@ -476,7 +476,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Khoj+AI+personal+assistant+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Khoj+AI+personal+assistant+in+gujarati&udm=50"
           }
         ]
       },
@@ -487,7 +487,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Document+AI+processing+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Document+AI+processing+in+gujarati&udm=50"
           }
         ]
       },
@@ -498,7 +498,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Retrieval+Augmented+Generation+RAG+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Retrieval+Augmented+Generation+RAG+in+gujarati&udm=50"
           }
         ]
       },
@@ -509,7 +509,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+CPU+and+RAM+in+computers+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+CPU+and+RAM+in+computers+in+gujarati&udm=50"
           }
         ]
       },
@@ -520,7 +520,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+GPU+Graphics+Processing+Unit+for+AI+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+GPU+Graphics+Processing+Unit+for+AI+in+gujarati&udm=50"
           }
         ]
       }
@@ -538,7 +538,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Linux+server+administration+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Linux+server+administration+in+gujarati&udm=50"
           }
         ]
       },
@@ -549,7 +549,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+APT+package+manager+and+dependencies+in+Linux+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+APT+package+manager+and+dependencies+in+Linux+in+gujarati&udm=50"
           }
         ]
       },
@@ -568,7 +568,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Docker+image+and+container+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Docker+image+and+container+in+gujarati&udm=50"
           }
         ]
       },
@@ -579,7 +579,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+host+operating+system+in+virtualization+and+containers+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+host+operating+system+in+virtualization+and+containers+in+gujarati&udm=50"
           }
         ]
       },
@@ -590,7 +590,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+system+and+storage+snapshots+backup+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+system+and+storage+snapshots+backup+in+gujarati&udm=50"
           }
         ]
       },
@@ -609,7 +609,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+AnythingLLM+document+AI+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+AnythingLLM+document+AI+in+gujarati&udm=50"
           }
         ]
       },
@@ -628,7 +628,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Git+GitHub+repository+fork+and+branch+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Git+GitHub+repository+fork+and+branch+in+gujarati&udm=50"
           }
         ]
       },
@@ -639,7 +639,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+source+code+and+software+build+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+source+code+and+software+build+in+gujarati&udm=50"
           }
         ]
       },
@@ -650,7 +650,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+GUI+Graphical+User+Interface+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+GUI+Graphical+User+Interface+in+gujarati&udm=50"
           }
         ]
       },
@@ -661,7 +661,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+software+ecosystem+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+software+ecosystem+in+gujarati&udm=50"
           }
         ]
       },
@@ -672,7 +672,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+data+and+AI+processing+pipeline+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+data+and+AI+processing+pipeline+in+gujarati&udm=50"
           }
         ]
       },
@@ -683,7 +683,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+database+and+query+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+database+and+query+in+gujarati&udm=50"
           }
         ]
       },
@@ -694,7 +694,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+software+logs+and+black+box+system+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+software+logs+and+black+box+system+in+gujarati&udm=50"
           }
         ]
       },
@@ -705,7 +705,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+system+prompt+in+AI+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+system+prompt+in+AI+in+gujarati&udm=50"
           }
         ]
       },
@@ -716,7 +716,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+metadata+filtering+in+RAG+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+metadata+filtering+in+RAG+in+gujarati&udm=50"
           }
         ]
       }
@@ -734,7 +734,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+SSD+vs+HDD+storage+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+SSD+vs+HDD+storage+in+gujarati&udm=50"
           }
         ]
       },
@@ -749,7 +749,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+PostgreSQL+database+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+PostgreSQL+database+in+gujarati&udm=50"
           }
         ]
       },
@@ -760,7 +760,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+file+sync+version+control+and+backup+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+file+sync+version+control+and+backup+in+gujarati&udm=50"
           }
         ]
       },
@@ -771,7 +771,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+GPU+VRAM+video+RAM+for+AI+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+GPU+VRAM+video+RAM+for+AI+in+gujarati&udm=50"
           }
         ]
       },
@@ -790,7 +790,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Edubuntu+and+GCompris+educational+software+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Edubuntu+and+GCompris+educational+software+in+gujarati&udm=50"
           }
         ]
       },
@@ -801,7 +801,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+chunking+in+RAG+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+chunking+in+RAG+in+gujarati&udm=50"
           }
         ]
       },
@@ -812,7 +812,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+vector+embeddings+and+vector+database+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+vector+embeddings+and+vector+database+in+gujarati&udm=50"
           }
         ]
       },
@@ -823,7 +823,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Generative+AI+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Generative+AI+in+gujarati&udm=50"
           }
         ]
       },
@@ -838,7 +838,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Python+programming+language+and+scripts+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Python+programming+language+and+scripts+in+gujarati&udm=50"
           }
         ]
       },
@@ -849,7 +849,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+PDF+Portable+Document+Format+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+PDF+Portable+Document+Format+in+gujarati&udm=50"
           }
         ]
       },
@@ -864,7 +864,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+pdfplumber+Python+library+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+pdfplumber+Python+library+in+gujarati&udm=50"
           }
         ]
       },
@@ -879,7 +879,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+OCR+Optical+Character+Recognition+and+Tesseract+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+OCR+Optical+Character+Recognition+and+Tesseract+in+gujarati&udm=50"
           }
         ]
       },
@@ -890,7 +890,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Regex+Regular+Expressions+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Regex+Regular+Expressions+in+gujarati&udm=50"
           }
         ]
       },
@@ -905,7 +905,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Markdown+text+format+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Markdown+text+format+in+gujarati&udm=50"
           }
         ]
       },
@@ -920,7 +920,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Streamlit+Python+web+framework+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Streamlit+Python+web+framework+in+gujarati&udm=50"
           }
         ]
       },
@@ -935,7 +935,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+HTML+CSS+and+JavaScript+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+HTML+CSS+and+JavaScript+in+gujarati&udm=50"
           }
         ]
       },
@@ -946,7 +946,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+context+window+in+LLM+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+context+window+in+LLM+in+gujarati&udm=50"
           }
         ]
       },
@@ -957,7 +957,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+JSON+and+CSV+data+formats+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+JSON+and+CSV+data+formats+in+gujarati&udm=50"
           }
         ]
       }
@@ -975,7 +975,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+OpenClaw+agentic+AI+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+OpenClaw+agentic+AI+in+gujarati&udm=50"
           }
         ]
       },
@@ -986,7 +986,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+GitHub+Stars+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+GitHub+Stars+in+gujarati&udm=50"
           }
         ]
       },
@@ -997,7 +997,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Agentic+AI+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Agentic+AI+in+gujarati&udm=50"
           }
         ]
       },
@@ -1008,7 +1008,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+learning+curve+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+learning+curve+in+gujarati&udm=50"
           }
         ]
       },
@@ -1019,7 +1019,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+plug+and+play+software+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+plug+and+play+software+in+gujarati&udm=50"
           }
         ]
       },
@@ -1030,7 +1030,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+vendor+lock+in+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+vendor+lock+in+in+gujarati&udm=50"
           }
         ]
       },
@@ -1049,7 +1049,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Docling+and+LlamaParse+document+parsing+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Docling+and+LlamaParse+document+parsing+in+gujarati&udm=50"
           }
         ]
       },
@@ -1060,7 +1060,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+document+layout+analysis+and+reading+order+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+document+layout+analysis+and+reading+order+in+gujarati&udm=50"
           }
         ]
       }
@@ -1078,7 +1078,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+technology+stack+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+technology+stack+in+gujarati&udm=50"
           }
         ]
       },
@@ -1093,7 +1093,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Hugging+Face+AI+platform+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Hugging+Face+AI+platform+in+gujarati&udm=50"
           }
         ]
       },
@@ -1104,7 +1104,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+hybrid+retrieval+and+reranking+in+RAG+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+hybrid+retrieval+and+reranking+in+RAG+in+gujarati&udm=50"
           }
         ]
       },
@@ -1115,7 +1115,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+vectorless+RAG+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+vectorless+RAG+in+gujarati&udm=50"
           }
         ]
       },
@@ -1130,7 +1130,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+GraphRAG+knowledge+graph+RAG+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+GraphRAG+knowledge+graph+RAG+in+gujarati&udm=50"
           }
         ]
       },
@@ -1141,7 +1141,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Linux+disk+partitions+and+mount+points+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Linux+disk+partitions+and+mount+points+in+gujarati&udm=50"
           }
         ]
       },
@@ -1156,7 +1156,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+LVM+Logical+Volume+Manager+in+Linux+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+LVM+Logical+Volume+Manager+in+Linux+in+gujarati&udm=50"
           }
         ]
       },
@@ -1171,7 +1171,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+RAGFlow+and+OpenRAG+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+RAGFlow+and+OpenRAG+in+gujarati&udm=50"
           }
         ]
       },
@@ -1186,7 +1186,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+ASME+IMECE+conference+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+ASME+IMECE+conference+in+gujarati&udm=50"
           }
         ]
       },
@@ -1201,7 +1201,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+ASME+Boiler+and+Pressure+Vessel+Code+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+ASME+Boiler+and+Pressure+Vessel+Code+in+gujarati&udm=50"
           }
         ]
       },
@@ -1212,7 +1212,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+quantized+AI+model+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+quantized+AI+model+in+gujarati&udm=50"
           }
         ]
       }
@@ -1230,7 +1230,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+tool+calling+function+calling+in+LLM+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+tool+calling+function+calling+in+LLM+in+gujarati&udm=50"
           }
         ]
       },
@@ -1245,7 +1245,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Google+Gemma+open+AI+models+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Google+Gemma+open+AI+models+in+gujarati&udm=50"
           }
         ]
       },
@@ -1256,7 +1256,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+software+frameworks+in+AI+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+software+frameworks+in+AI+in+gujarati&udm=50"
           }
         ]
       },
@@ -1267,7 +1267,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+CAD+Computer+Aided+Design+3D+modeling+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+CAD+Computer+Aided+Design+3D+modeling+in+gujarati&udm=50"
           }
         ]
       },
@@ -1278,7 +1278,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+AI+3D+CAD+modeling+automation+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+AI+3D+CAD+modeling+automation+in+gujarati&udm=50"
           }
         ]
       },
@@ -1289,7 +1289,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Natural+Language+Processing+NLP+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Natural+Language+Processing+NLP+in+gujarati&udm=50"
           }
         ]
       },
@@ -1300,7 +1300,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Knowledge+Graph+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Knowledge+Graph+in+gujarati&udm=50"
           }
         ]
       },
@@ -1311,7 +1311,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+AI+inference+engine+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+AI+inference+engine+in+gujarati&udm=50"
           }
         ]
       },
@@ -1326,7 +1326,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+LLM+quantization+and+GGUF+format+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+LLM+quantization+and+GGUF+format+in+gujarati&udm=50"
           }
         ]
       },
@@ -1341,7 +1341,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+llama.cpp+inference+engine+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+llama.cpp+inference+engine+in+gujarati&udm=50"
           }
         ]
       },
@@ -1356,7 +1356,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+vLLM+Continuous+Batching+PagedAttention+KV+Cache+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+vLLM+Continuous+Batching+PagedAttention+KV+Cache+in+gujarati&udm=50"
           }
         ]
       },
@@ -1367,7 +1367,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Speculative+Decoding+and+LLM+tokens+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Speculative+Decoding+and+LLM+tokens+in+gujarati&udm=50"
           }
         ]
       },
@@ -1378,7 +1378,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+pre-built+binaries+and+software+overhead+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+pre-built+binaries+and+software+overhead+in+gujarati&udm=50"
           }
         ]
       },
@@ -1389,7 +1389,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+FOMO+Fear+of+Missing+Out+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+FOMO+Fear+of+Missing+Out+in+gujarati&udm=50"
           }
         ]
       }
@@ -1407,7 +1407,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Harness+Engineering+AI+control+layer+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Harness+Engineering+AI+control+layer+in+gujarati&udm=50"
           }
         ]
       },
@@ -1418,7 +1418,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+permissions+and+audit+logs+in+security+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+permissions+and+audit+logs+in+security+in+gujarati&udm=50"
           }
         ]
       },
@@ -1429,7 +1429,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+PII+Personally+Identifiable+Information+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+PII+Personally+Identifiable+Information+in+gujarati&udm=50"
           }
         ]
       },
@@ -1444,7 +1444,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+NIST+AI+Risk+Management+Framework+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+NIST+AI+Risk+Management+Framework+in+gujarati&udm=50"
           }
         ]
       },
@@ -1463,7 +1463,7 @@ const BOOK_GLOSSARY = [
           },
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+ISO+and+ASME+engineering+standards+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+ISO+and+ASME+engineering+standards+in+gujarati&udm=50"
           }
         ]
       },
@@ -1474,7 +1474,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+AI+governance+and+privacy+policies+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+AI+governance+and+privacy+policies+in+gujarati&udm=50"
           }
         ]
       }
@@ -1492,7 +1492,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+data+confidentiality+and+data+ownership+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+data+confidentiality+and+data+ownership+in+gujarati&udm=50"
           }
         ]
       },
@@ -1503,7 +1503,7 @@ const BOOK_GLOSSARY = [
         "links": [
           {
             "label": "Google પર ગુજરાતીમાં વધુ માહિતી",
-            "url": "https://www.google.com/search?q=explain+Human+in+the+Loop+AI+in+gujarati"
+            "url": "https://www.google.com/search?q=explain+Human+in+the+Loop+AI+in+gujarati&udm=50"
           }
         ]
       }

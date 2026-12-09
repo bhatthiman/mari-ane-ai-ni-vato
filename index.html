@@ -57,9 +57,10 @@
       color: #cbd9ee;
     }
     .container {
-      max-width: 900px;
+      width: 100%;
+      max-width: 1200px;
       margin: 0 auto;
-      padding: 0.7rem 0.75rem 2rem;
+      padding: 0.7rem 1rem 2rem;
     }
     .controls {
       background: var(--card);
@@ -211,6 +212,26 @@
       font-size: 0.8rem;
       border-top: 1px solid var(--border);
       margin-top: 1.25rem;
+    }
+
+    /* Use nearly the full screen width on phones and small tablets. */
+    @media (max-width: 600px) {
+      .container {
+        padding: 0.55rem 0.3rem 1.5rem;
+      }
+
+      .term-card {
+        padding: 0.6rem 0.65rem;
+        border-radius: 6px;
+      }
+
+      .chapter-header {
+        padding: 0.45rem 0.6rem;
+      }
+
+      .controls {
+        border-radius: 6px;
+      }
     }
   </style>
 </head>
